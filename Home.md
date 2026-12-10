@@ -41,3 +41,10 @@ flowchart LR
 | Board `#23` | Investor Leaderboard Project Board | https://github.com/orgs/Colorado-Startups/projects/23 |
 | `Done` | `#1` Directory + rubric + Venturus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/investor-leaderboard/issues/1 |
 | `Next` | `#6` March 2027 intake · `#7` Bayesian Fan Favorites · `PR #3` | https://github.com/Colorado-Startups/investor-leaderboard/issues |
+
+## 🔄 2026-12-10 Master Plan Sync
+
+| Surface | State | Trackers |
+| --- | --- | --- |
+| Live Hub Integration | Tab #2 (`Investors`) on `coloradostartups.org` nav (`website#234`, `ce462ef`); unified 81-firm count parity across Explore & `/investors/`. | [`Project #23`](https://github.com/orgs/Colorado-Startups/projects/23) · [Issues](https://github.com/Colorado-Startups/investor-leaderboard/issues) |
+| Community Integration | Connected with open-source [`Colorado-Startups/communitas`](https://github.com/Colorado-Startups/communitas) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
