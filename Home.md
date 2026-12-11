@@ -19,7 +19,8 @@ flowchart LR
 | Track | Measure | Guard |
 | --- | --- | --- |
 | Verified Capital Deployed | 3-year USD deployed into Colorado companies only | Non-Colorado deals excluded; D1 wall + 90-day purge |
-| Investor Fan Favorites | 7 weighted criteria (`1` to `5`, Bayesian `m = 10`) | Email-verified raters, zero ghosting & founder friendliness scored |
+| Founder Rating Rubric | 7 weighted criteria (`1` to `5`, `N >= 5`, Bayesian `m = 10`, `24`-month half-life decay) | `Peak Backer` to `Trail Partner` public at `N >= 5`; caution tiers gated on `community.coloradostartups.org` |
+| Shared Leaderboard Engine | Shared `$99` Worker + D1 schema in `Colorado-Startups/startup-leaderboard` | Tracked via [`#8`](https://github.com/Colorado-Startups/investor-leaderboard/issues/8) + [`website#167`](https://github.com/Colorado-Startups/website/issues/167) |
 | Web hub | `https://coloradostartups.org/investors/` | First-party source verified |
 | Named MCP | `https://coloradostartups.org/mcp/venturus` | `READ_ONLY` keyless Streamable HTTP |
 | Discovery | `https://coloradostartups.org/mcp/venturus/server-card` | `/.well-known/ai-catalog.json` (`0.9`) |
@@ -40,11 +41,11 @@ flowchart LR
 | --- | --- | --- |
 | Board `#23` | Investor Leaderboard Project Board | https://github.com/orgs/Colorado-Startups/projects/23 |
 | `Done` | `#1` Directory + rubric + Venturus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/investor-leaderboard/issues/1 |
-| `Next` | `#6` March 2027 intake · `#7` Bayesian Fan Favorites · `PR #3` | https://github.com/Colorado-Startups/investor-leaderboard/issues |
+| `Next` | [`#8`](https://github.com/Colorado-Startups/investor-leaderboard/issues/8) Venturus + 5-tier Engine coordination · `#6` March 2027 intake · `#7` Bayesian Fan Favorites · `PR #3` | https://github.com/Colorado-Startups/investor-leaderboard/issues |
 
-## 🔄 2026-12-10 Master Plan Sync
+## 🔄 Ecosystem Sync
 
 | Surface | State | Trackers |
 | --- | --- | --- |
-| Live Hub Integration | Tab #2 (`Investors`) on `coloradostartups.org` nav (`website#234`, `ce462ef`); unified 81-firm count parity across Explore & `/investors/`. | [`Project #23`](https://github.com/orgs/Colorado-Startups/projects/23) · [Issues](https://github.com/Colorado-Startups/investor-leaderboard/issues) |
-| Community Integration | Connected with open-source [`Colorado-Startups/communitas`](https://github.com/Colorado-Startups/communitas) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
+| Live Hub Integration | Tab #2 (`Investors`) on `coloradostartups.org` nav (`website#234`); unified `81`-firm count parity + 5-tier Founder Rating Rubric (`#167`). | [`Project #23`](https://github.com/orgs/Colorado-Startups/projects/23) · [Issues](https://github.com/Colorado-Startups/investor-leaderboard/issues) |
+| Community Integration | Connected with open-source [`Colorado-Startups/guildalf`](https://github.com/Colorado-Startups/guildalf) (gates `Rocky Path` & `Greedy Goblin` caution tiers) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
