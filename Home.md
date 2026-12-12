@@ -40,8 +40,9 @@ flowchart LR
 
 | State | Item | Link |
 | --- | --- | --- |
-| Board `#23` | Investor Leaderboard Project Board | [Project #23](https://github.com/orgs/Colorado-Startups/projects/23) |
-| `Done` | S8a strict Node 24 TypeScript migration + tracked `dist/` | [PR #13](https://github.com/Colorado-Startups/investor-leaderboard/pull/13) |
-| `In Progress` | S8b `worker/`, D1 schema, `leaderbeard` pin, and 5-tier / 24m decay rubric | [Issue #11](https://github.com/Colorado-Startups/investor-leaderboard/issues/11) |
-| `Next` | March 2027 Colorado-only capital intake and Bayesian Fan Favorites quorum | [Issues #6 & #7](https://github.com/Colorado-Startups/investor-leaderboard/issues) |
+| Board `#23` | Investor Leaderboard Project Board (ordered `Next` -> `Done`) | [Project #23](https://github.com/orgs/Colorado-Startups/projects/23) |
+| `Next` (`P1`) | `#6` Run March 2027 verified 3-year Colorado-only capital deployed intake | [Issue #6](https://github.com/Colorado-Startups/investor-leaderboard/issues/6) |
+| `Next` (`P2`) | `#7` Publish Bayesian 7-criteria Investor Karma (`N >= 5` quorum, `m = 10`, `C = 3.0`) | [Issue #7](https://github.com/Colorado-Startups/investor-leaderboard/issues/7) |
+| `Done` | `S8a` (`PR #13`) + `S8b` (`worker/`, D1 schema, `leaderbeard` pin, 5-tier decay), `#8`-`#12` | [Closed Issues](https://github.com/Colorado-Startups/investor-leaderboard/issues?q=is%3Aissue+is%3Aclosed) |
+| Engine | Upstream engine & Claude Directory consolidated on `Colorado-Startups/leaderbeard` | [Leaderbeard Wiki](https://github.com/Colorado-Startups/leaderbeard/wiki) |
 | Community Gate | `Rocky Path` and `Greedy Goblin` caution tiers gated on Guildalf | [Project #30](https://github.com/orgs/Colorado-Startups/projects/30) |
