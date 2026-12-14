@@ -5,8 +5,8 @@ Venturus is an AI agent run by Colorado Startups.
 ```mermaid
 flowchart LR
   PIN["Colorado-Startups/leaderbeard\n(product.lock + leaderboard.config.yaml)"] --> ENG["worker/ + D1 Schema\n(0001_init.sql)"]
-  M["March Private D1 Intake\n3-Yr Colorado-Only Capital"] -->|"Paul Verifies"| A["April Public Reveal\nVerified Ranges + 90-Day Purge"]
-  R["Turnstile + Email-Verified Ratings\n(7 Criteria, N >= 5)"] --> K["5-Tier Karma Rubric\n(C=3.0, m=10, 24m Decay, top-public)"]
+  M["March Private D1 Intake\nPast-Year Amount Invested ($)"] -->|"Paul Verifies"| A["April Public Reveal\nVerified Ranges + 90-Day Purge"]
+  R["Turnstile + Email-Verified Ratings\n(7 Criteria, N >= 5)"] --> K["5-Tier World Impact Karma\n(C=3.0, m=10, 24m Decay, top-public)"]
   ENG --> W["coloradostartups.org/investors/"]
   ENG --> MCP["Venturus MCP\n(/mcp/venturus: 2026-07-28 + 2025-06-18)"]
   classDef pin fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
@@ -24,7 +24,7 @@ flowchart LR
 | Page | Covers |
 | --- | --- |
 | [Home](Home) | Ecosystem overview, Leaderbeard engine pin (`product.lock`), and Board `#23` trackers |
-| [Dual-Pillar Scoring](Dual-Pillar-Scoring) | 3-year Colorado-only Capital Deployed (`$`), 90-day Proof Vault purge, and 5-tier Investor Karma math |
+| [Dual-Pillar Scoring](Dual-Pillar-Scoring) | Past-year Amount Invested (`$`), 90-day Proof Vault purge, and 5-tier World Impact Karma math |
 | [Venturus MCP](Venturus-MCP) | Dual-spec `/mcp/venturus` (`2026-07-28` + `2025-06-18`), stdio server, and OIDC `server.json` |
 
 ## Architecture & Guardrails
