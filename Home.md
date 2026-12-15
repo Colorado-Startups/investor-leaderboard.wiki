@@ -31,7 +31,7 @@ flowchart LR
 
 | Layer | Runtime | Public Boundary |
 | --- | --- | --- |
-| Directory & Validator (`data/`, `scripts/`) | Node 24 strict TypeScript | Official first-party HTTPS URLs only; zero raw deal sheets or email addresses |
+| Directory & Validator (`data/`, `scripts/`) | Node 24 strict TypeScript | `42` verified investor firms (`29` street-geocoded after [`PR #19`](https://github.com/Colorado-Startups/investor-leaderboard/pull/19): Iron Gate Capital + Greenmont Capital); official HTTPS & SEC URLs only |
 | Upstream Engine Pin (`product.lock`, `leaderboard.config.yaml`) | `Colorado-Startups/leaderbeard` | Weekly automated `.github/workflows/bump.yml` PRs |
 | Edge Worker & D1 (`worker/`) | Cloudflare Workers + D1 (`0001_init.sql`) | Public JSON feeds, Turnstile + hashed D1 ratings, March/April Proof Vault with 90-day purge |
 | MCP Bridge (`mcp/`) | Shared `mcp/core.ts` | Dual-spec Streamable HTTP `/mcp/venturus` and offline `mcp/stdio-server.ts` |
@@ -43,6 +43,6 @@ flowchart LR
 | Board `#23` | Investor Leaderboard Project Board (ordered `Next` -> `Done`) | [Project #23](https://github.com/orgs/Colorado-Startups/projects/23) |
 | `Next` (`P1`) | `#6` Run March 2027 verified 3-year Colorado-only capital deployed intake | [Issue #6](https://github.com/Colorado-Startups/investor-leaderboard/issues/6) |
 | `Next` (`P2`) | `#7` Publish Bayesian 7-criteria Investor Karma (`N >= 5` quorum, `m = 10`, `C = 3.0`) | [Issue #7](https://github.com/Colorado-Startups/investor-leaderboard/issues/7) |
-| `Done` | `S8a` (`PR #13`) + `S8b` (`worker/`, D1 schema, `leaderbeard` pin, 5-tier decay), `#8`-`#12` | [Closed Issues](https://github.com/Colorado-Startups/investor-leaderboard/issues?q=is%3Aissue+is%3Aclosed) |
+| `Done` | `Track 12B` (`PR #19`, `29/42` street pins), `S8a` (`PR #13`) + `S8b` (`worker/`, D1 schema, `leaderbeard` pin, 5-tier decay), `#8`-`#12` | [Closed Issues](https://github.com/Colorado-Startups/investor-leaderboard/issues?q=is%3Aissue+is%3Aclosed) |
 | Engine | Upstream engine & Claude Directory consolidated on `Colorado-Startups/leaderbeard` | [Leaderbeard Wiki](https://github.com/Colorado-Startups/leaderbeard/wiki) |
 | Community Gate | `Rocky Path` and `Greedy Goblin` caution tiers gated on Guildalf | [Project #30](https://github.com/orgs/Colorado-Startups/projects/30) |
