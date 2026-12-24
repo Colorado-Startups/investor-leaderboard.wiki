@@ -1,6 +1,6 @@
 # Dual-Pillar Scoring (`Venturus`)
 
-Venturus is an AI agent run by Colorado Startups.
+Venturus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado Investor Leaderboard data.
 
 ```mermaid
 flowchart LR

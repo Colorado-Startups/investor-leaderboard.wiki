@@ -1,6 +1,6 @@
 # Colorado Investor Leaderboard Wiki (`Venturus`)
 
-Venturus is an AI agent run by Colorado Startups.
+Venturus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado Investor Leaderboard data (Brand Decision 147, [`Colorado-Startups/brand@v5.10.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0)).
 
 ```mermaid
 flowchart LR
@@ -43,7 +43,7 @@ flowchart LR
 | Board `#23` | Investor Leaderboard Project Board (ordered `Next` -> `Done`) | [Project #23](https://github.com/orgs/Colorado-Startups/projects/23) |
 | `Next` (`P1`) | `#6` Run March 2027 verified 3-year Colorado-only capital deployed intake | [Issue #6](https://github.com/Colorado-Startups/investor-leaderboard/issues/6) |
 | `Next` (`P2`) | `#7` Publish Bayesian 7-criteria Investor Karma (`N >= 5` quorum, `m = 10`, `C = 3.0`) | [Issue #7](https://github.com/Colorado-Startups/investor-leaderboard/issues/7) |
-| `Done` | [`PR #26`](https://github.com/Colorado-Startups/investor-leaderboard/pull/26) (`d1a2095`, closes `#25`: removed prose dash blocking from `tools/checks.ts`), `PVTI_lADOE8y6T84BvRHlzhTnCeE` ([`PR #23`](https://github.com/Colorado-Startups/investor-leaderboard/pull/23), `93` firms / `57` pins), `7` locked regions ([`PR #22`](https://github.com/Colorado-Startups/investor-leaderboard/pull/22): `therma-caldera` + `helios-mesa`), `Track 12B` (`PR #19`, `29/42` street pins), `S8a` (`PR #13`) + `S8b` (`worker/`, D1 schema, `leaderbeard` pin, 5-tier decay), `#8`-`#12` | [Closed Issues](https://github.com/Colorado-Startups/investor-leaderboard/issues?q=is%3Aissue+is%3Aclosed) |
+| `Done` | [`PR #31`](https://github.com/Colorado-Startups/investor-leaderboard/pull/31) (Hero Agents rename, `brand@v5.10.0`, Decision 147), [`PR #26`](https://github.com/Colorado-Startups/investor-leaderboard/pull/26) (`d1a2095`, closes `#25`: removed prose dash blocking from `tools/checks.ts`), `PVTI_lADOE8y6T84BvRHlzhTnCeE` ([`PR #23`](https://github.com/Colorado-Startups/investor-leaderboard/pull/23), `93` firms / `57` pins), `7` locked regions ([`PR #22`](https://github.com/Colorado-Startups/investor-leaderboard/pull/22): `therma-caldera` + `helios-mesa`), `Track 12B` (`PR #19`, `29/42` street pins), `S8a` (`PR #13`) + `S8b` (`worker/`, D1 schema, `leaderbeard` pin, 5-tier decay), `#8`-`#12` | [Closed Issues](https://github.com/Colorado-Startups/investor-leaderboard/issues?q=is%3Aissue+is%3Aclosed) |
 | Engine | Upstream engine & Claude Directory consolidated on `Colorado-Startups/leaderbeard` | [Leaderbeard Wiki](https://github.com/Colorado-Startups/leaderbeard/wiki) |
 | Community Gate | `Rocky Path` and `Greedy Goblin` caution tiers gated on Guildalf | [Project #30](https://github.com/orgs/Colorado-Startups/projects/30) |
 | Rate Anchor & Quest Hook | `#rate-karma` (`karma-investors` / `karma_investors`) at `https://coloradostartups.org/investors/rate/#rate-karma`; verified community members submit in one step | [PR #28](https://github.com/Colorado-Startups/investor-leaderboard/pull/28) |
