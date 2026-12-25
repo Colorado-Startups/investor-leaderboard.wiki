@@ -27,8 +27,10 @@ flowchart LR
 | Prior Mean (`C`) | `3.00` | Fixed midpoint so gated caution rows never shift public standings |
 | Shrinkage Weight (`m`) | `10` | Dampens small-sample rating spikes |
 | Recency Half-Life | `24` months | Exponential time decay (`0.5^(months/24)`) keeps scores current |
-| Public Quorum (`N`) | `5` | Minimum verified ratings before any tier publishes |
+| Public Quorum (`N`) | `5` | Minimum account-verified ratings before any tier publishes |
 | Visibility Default | `top-public` | Top 3 positive tiers publish; `< 2.80` tiers stay member-gated on Guildalf |
+| Verification | `Account + Turnstile` | Verified Colorado Startups account (`X-CS-Verified-Session` with immutable `sub`) plus Cloudflare Turnstile |
+| Rate Anchor & Quest Hook | `#rate-karma` | `karma-investors` (`karma_investors` in D1) at `https://coloradostartups.org/investors/rate/#rate-karma`; one active rating per investor per account, updatable anytime, prefilled via `GET /api/ratings/mine` |
 
 ### Seven Weighted Criteria (`sum = 1.00`)
 
